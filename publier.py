@@ -21,16 +21,16 @@ if a:
     for p in motifs:
         x=re.search(p,titre+'\n'+h,re.I)
         if x: sys.exit(f'BLOQUE : motif interdit « {p} » pres de : …{h[max(0,x.start()-80):x.end()+60]}…')
-    L=[e for e in L if e['id']!=date]+[dict(id=date,type='fond',date=date,titre='Veille de fond · '+titre,html=h)]
+    L=[e for e in L if e['id']!=date]+[dict(id=date,type='quotidien',date=date,titre=titre,html=h)]
 L.sort(key=lambda e:e['date'],reverse=True)
 d=lambda x:format_datetime(datetime.fromisoformat(x+'T05:00:00').replace(tzinfo=ZoneInfo('Europe/Paris')))
 X=f'''<?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel>
-<title>Veille QSR France</title>
+<title>Veille PME et QSR</title>
 <link>{BASE}/</link>
 <atom:link href="{BASE}/feed.xml" rel="self" type="application/rss+xml"/>
-<description>Veille de la restauration rapide en France : enseignes, franchise, marché, réglementation.</description>
+<description>Stratégie, structuration, reprise d'entreprise et restauration rapide : une lecture par matin.</description>
 <language>fr-FR</language>
 <lastBuildDate>{d(L[0]['date'])}</lastBuildDate>
 '''+''.join(f'''<item>

@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel>
-<title>Veille QSR France</title>
+<title>Veille PME et QSR</title>
 <link>https://maeflo228.github.io/veille-actu/</link>
 <atom:link href="https://maeflo228.github.io/veille-actu/feed.xml" rel="self" type="application/rss+xml"/>
-<description>Veille de la restauration rapide en France : enseignes, franchise, marché, réglementation.</description>
+<description>Stratégie, structuration, reprise d'entreprise et restauration rapide : une lecture par matin.</description>
 <language>fr-FR</language>
 <lastBuildDate>Sun, 27 Dec 2026 05:00:00 +0100</lastBuildDate>
 <item>
